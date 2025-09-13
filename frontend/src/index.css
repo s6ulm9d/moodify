@@ -1,0 +1,118 @@
+/* Global setup */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #000000;
+  color: #1e1e2f;
+  overflow-x: hidden;
+}
+
+/* Container for central content */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* Headings */
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #000000; /* default color */
+  transition: color 0.3s ease; /* smooth transition */
+}
+
+h1:hover {
+  color: #00eeff; /* color on hover */
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #1e1e2f;
+}
+
+/* Cards */
+.card {
+  background: linear-gradient(135deg,  #48a8d9, #000000); /* subtle white-to-light-gray gradient */
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15); /* softer shadow for depth */
+  padding: 2rem;
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: 500px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2); /* slightly larger shadow on hover */
+  background: linear-gradient(135deg, #000000, #0a1543); /* hover gradient for effect */
+}
+
+
+/* Buttons */
+button {
+  background-color: #151337;
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 12px;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 1rem;
+}
+
+button:hover {
+  background-color: #6366f1;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Inputs */
+input, select, textarea {
+  width: 100%;
+  padding: 0.5rem 0.8rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border: 1px solid #3764a8;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 6px rgba(79,70,229,0.3);
+}
+
+/* Paragraphs / small text */
+p, small {
+  font-size: 0.9rem;
+  color: #000000;
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+/* Flex helpers */
+.flex-center { display: flex; justify-content: center; align-items: center; }
+.flex-col { display: flex; flex-direction: column; gap: 1.5rem; }
+
+/* Video container */
+video {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #000000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+ 
